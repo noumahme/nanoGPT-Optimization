@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hpc-ai-benchmark"
+version = "0.1.0"
+description = "MPI-based GPU training prototype for HPC/AI benchmarking"
+requires-python = ">=3.10"
+dependencies = [
+  "mpi4py>=3.1",
+  "numpy>=1.24",
+  "torch>=2.2",
+  "torchvision>=0.17"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
